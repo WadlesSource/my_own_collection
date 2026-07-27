@@ -9,3 +9,6 @@
 # own secret vars store.
 *.auto.tfvars
 *.secret
+ansible/
+venv/
+*.tar.gz
